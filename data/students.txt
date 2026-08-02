@@ -1,0 +1,95 @@
+# CLOUDEXIFY SCHOLAR COMMAND CENTER - DATA FILE
+# Format version: 2.0
+# Every student is stored in a labeled, human-readable block.
+TOTAL_RECORDS=6
+
+================================================================
+BEGIN_STUDENT
+ID=1
+ROLL_NUMBER=101
+NAME=Ayesha Khan
+MATH_MARKS=91.00
+PHYSICS_MARKS=88.00
+ENGLISH_MARKS=94.00
+ATTENDANCE_PERCENT=96.00
+AVERAGE=91.00
+LETTER_GRADE=A+
+RESULT_STATUS=PASS
+END_STUDENT
+================================================================
+
+================================================================
+BEGIN_STUDENT
+ID=2
+ROLL_NUMBER=102
+NAME=Bilal Ahmed
+MATH_MARKS=76.00
+PHYSICS_MARKS=71.00
+ENGLISH_MARKS=68.00
+ATTENDANCE_PERCENT=82.00
+AVERAGE=71.67
+LETTER_GRADE=B
+RESULT_STATUS=PASS
+END_STUDENT
+================================================================
+
+================================================================
+BEGIN_STUDENT
+ID=3
+ROLL_NUMBER=103
+NAME=Hamza Ali
+MATH_MARKS=39.00
+PHYSICS_MARKS=62.00
+ENGLISH_MARKS=55.00
+ATTENDANCE_PERCENT=80.00
+AVERAGE=52.00
+LETTER_GRADE=D
+RESULT_STATUS=FAIL
+END_STUDENT
+================================================================
+
+================================================================
+BEGIN_STUDENT
+ID=4
+ROLL_NUMBER=104
+NAME=Iqra Noor
+MATH_MARKS=85.00
+PHYSICS_MARKS=90.00
+ENGLISH_MARKS=87.00
+ATTENDANCE_PERCENT=92.00
+AVERAGE=87.33
+LETTER_GRADE=A
+RESULT_STATUS=PASS
+END_STUDENT
+================================================================
+
+================================================================
+BEGIN_STUDENT
+ID=5
+ROLL_NUMBER=105
+NAME=Sara Malik
+MATH_MARKS=60.00
+PHYSICS_MARKS=58.00
+ENGLISH_MARKS=64.00
+ATTENDANCE_PERCENT=68.00
+AVERAGE=60.67
+LETTER_GRADE=C
+RESULT_STATUS=FAIL
+END_STUDENT
+================================================================
+
+================================================================
+BEGIN_STUDENT
+ID=6
+ROLL_NUMBER=106
+NAME=Zain Raza
+MATH_MARKS=48.00
+PHYSICS_MARKS=44.00
+ENGLISH_MARKS=52.00
+ATTENDANCE_PERCENT=76.00
+AVERAGE=48.00
+LETTER_GRADE=F
+RESULT_STATUS=FAIL
+END_STUDENT
+================================================================
+

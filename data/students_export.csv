@@ -1,0 +1,7 @@
+ID,Roll Number,Name,Math,Physics,English,Average,Grade,Attendance,Result,Risk Signal
+1,101,"Ayesha Khan",91.00,88.00,94.00,91.00,A+,96.00,PASS,""
+2,102,"Bilal Ahmed",76.00,71.00,68.00,71.67,B,82.00,PASS,""
+3,103,"Hamza Ali",39.00,62.00,55.00,52.00,D,80.00,FAIL,"Math below 40; Average support band"
+4,104,"Iqra Noor",85.00,90.00,87.00,87.33,A,92.00,PASS,""
+5,105,"Sara Malik",60.00,58.00,64.00,60.67,C,68.00,FAIL,"Attendance below 75%"
+6,106,"Zain Raza",48.00,44.00,52.00,48.00,F,76.00,FAIL,"Attendance watch; Average below 50"
